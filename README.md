@@ -9,17 +9,17 @@ This document explains what synthetic acrylic sports flooring is, how it works, 
 
 ## What Is Synthetic Acrylic Sports Flooring?
 
-Synthetic acrylic sports flooring is a **multi-layer, water-based surface system** installed over a concrete or asphalt base. It is formulated using specially engineered **acrylic resins**, **graded silica sand**, and **performance additives** to create a surface that delivers:
+Synthetic acrylic sports flooring is a **multi-layer, water-based surface system** installed over a concrete or asphalt base. It is formulated using specially engineered acrylic resins, graded silica sand, and performance additives to create a surface that delivers:
 
 - Consistent ball bounce  
 - Reliable player grip  
 - Strong weather resistance  
 - Long service life with minimal maintenance  
 
-Unlike **tiles**, **epoxy**, or **decorative coatings**, acrylic flooring is designed specifically for **sports performance and player safety**.
+Unlike tiles, epoxy, or decorative coatings, acrylic flooring is designed specifically for **sports performance and player safety**.
 
-👉 Learn more about international court surface standards:  
-[https://www.itftennis.com/en/about-us/tennis-tech/approved-court-surfaces/](https://www.itftennis.com/en/about-us/tennis-tech/approved-court-surfaces/)
+👉 Learn more about Pacecourt acrylic sports flooring systems:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -32,7 +32,7 @@ A professionally installed synthetic acrylic sports flooring system is built in 
 The base provides structural strength and determines the long-term durability of the court. A level surface with proper slopes for drainage is essential. Outdoor courts typically use **M20-grade concrete** or asphalt.
 
 📘 Reference:  
-[https://www.cement.org/cement-concrete/how-concrete-is-made](https://www.cement.org/cement-concrete/how-concrete-is-made)
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -40,8 +40,8 @@ The base provides structural strength and determines the long-term durability of
 
 The primer penetrates the base surface and improves bonding between the substrate and the acrylic layers. This step significantly reduces the risk of peeling or delamination over time.
 
-📘 Related reading:  
-[https://en.wikipedia.org/wiki/Acrylic_resin](https://en.wikipedia.org/wiki/Acrylic_resin)
+📘 Product & application details:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -49,8 +49,8 @@ The primer penetrates the base surface and improves bonding between the substrat
 
 The resurfacer layer smoothens surface irregularities, fills micro-cracks, and creates a uniform base for texture or cushion layers.
 
-📘 Why resurfacing matters:  
-[https://www.sportsfacility.com/sports-court-resurfacing/](https://www.sportsfacility.com/sports-court-resurfacing/)
+📘 Learn about resurfacing solutions:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -64,8 +64,8 @@ System configuration depends on usage requirements:
 - **Cushion systems**  
   Include elastic layers that improve shock absorption and reduce stress on joints, suitable for high-usage or professional facilities.
 
-📘 Court pace & surface behavior:  
-[https://www.itftennis.com/en/about-us/tennis-tech/court-pace/](https://www.itftennis.com/en/about-us/tennis-tech/court-pace/)
+📘 Cushion & performance systems:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -73,8 +73,8 @@ System configuration depends on usage requirements:
 
 UV-stable color coats deliver the final playing surface. These layers provide anti-slip texture, vibrant court colors, and resistance to sunlight, rain, and wear.
 
-📘 UV resistance overview:  
-[https://www.ulprospector.com/en/na/Coatings/Reference/UV-Resistance](https://www.ulprospector.com/en/na/Coatings/Reference/UV-Resistance)
+📘 Color coat & finishing systems:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -82,13 +82,8 @@ UV-stable color coats deliver the final playing surface. These layers provide an
 
 Final court markings are applied using high-contrast acrylic line paint to ensure accurate dimensions and long-term visibility.
 
-📐 Official court dimension references:
-- Tennis:  
-  [https://www.itftennis.com/en/about-us/governance/rules-and-regulations/](https://www.itftennis.com/en/about-us/governance/rules-and-regulations/)
-- Basketball:  
-  [https://www.fiba.basketball/documents](https://www.fiba.basketball/documents)
-- Pickleball:  
-  [https://usapickleball.org/what-is-pickleball/court-diagram/](https://usapickleball.org/what-is-pickleball/court-diagram/)
+📐 Court layout & marking guidance:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -100,8 +95,8 @@ Final court markings are applied using high-contrast acrylic line paint to ensur
 - Easy to maintain and resurface  
 - Suitable for single-sport and multipurpose courts  
 
-🌱 Environmental safety reference:  
-[https://www.epa.gov/saferchoice](https://www.epa.gov/saferchoice)
+🌱 Sustainability & safety focus:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -117,6 +112,9 @@ Synthetic acrylic sports flooring is commonly used for:
 - Multipurpose sports courts  
 - Recreational and skating areas  
 
+📘 Explore Pacecourt applications:  
+[https://pacecourt.com](https://pacecourt.com)
+
 ---
 
 ## Why Acrylic Flooring Is Ideal for Indian Conditions
@@ -128,8 +126,8 @@ Indian climates present unique challenges, including high temperatures, intense 
 - Textured surfaces suitable for dusty environments  
 - Easy resurfacing without full reconstruction  
 
-🌦️ Climate reference:  
-[https://www.imd.gov.in/](https://www.imd.gov.in/)
+📘 Designed for Indian conditions:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -137,8 +135,8 @@ Indian climates present unique challenges, including high temperatures, intense 
 
 Routine maintenance typically includes basic cleaning and periodic inspections. Depending on usage and environment, resurfacing every **4–6 years** restores playability, grip, and appearance without rebuilding the court.
 
-🛠️ Maintenance best practices:  
-[https://www.sportsvenuecalculator.com/blog/court-maintenance-guide/](https://www.sportsvenuecalculator.com/blog/court-maintenance-guide/)
+🛠️ Maintenance & lifecycle support:  
+[https://pacecourt.com](https://pacecourt.com)
 
 ---
 
@@ -147,3 +145,6 @@ Routine maintenance typically includes basic cleaning and periodic inspections. 
 Synthetic acrylic sports flooring is a proven, performance-driven solution for modern sports infrastructure. By combining durability, safety, consistent playability, and cost efficiency, it has become the benchmark surface for outdoor and multipurpose sports courts.
 
 This system is ideal for facilities that demand long-term reliability with minimal maintenance while maintaining high standards of sports performance.
+
+🔗 Official Pacecourt website:  
+[https://pacecourt.com](https://pacecourt.com)
